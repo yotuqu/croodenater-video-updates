@@ -7,17 +7,17 @@
 動画編集ソフト「コーディネーター（Croodenater Video）」のダウンロード場所です。
 Mac・Windows・Linuxに対応しています。
 
-### ダウンロード（最新版 1.4.0）
+### ダウンロード（最新版 1.4.1）
 
 お使いのOSに合ったファイルをクリックすると、そのままダウンロードできます。GitHubのアカウントは要りません。
 
 | OS | ファイル |
 | --- | --- |
-| Mac（Apple Silicon） | [CroodenaterVideo-1.4.0-b3.dmg](https://github.com/yotuqu/croodenater-video-updates/releases/download/mac-arm64/CroodenaterVideo-1.4.0-b3.dmg) |
-| Windows（x64） | [CroodenaterVideo-windows-x64-1.4.0-b3.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.0-b3.exe) |
-| Linux（x86_64） | [CroodenaterVideo-linux-x86_64-1.4.0-b3.AppImage](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.0-b3.AppImage) |
+| Mac（Apple Silicon） | [CroodenaterVideo-1.4.1-b4.dmg](https://github.com/yotuqu/croodenater-video-updates/releases/download/mac-arm64/CroodenaterVideo-1.4.1-b4.dmg) |
+| Windows（x64） | [CroodenaterVideo-windows-x64-1.4.1-b4.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.1-b4.exe) |
+| Linux（x86_64） | [CroodenaterVideo-linux-x86_64-1.4.1-b4.AppImage](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.1-b4.AppImage) |
 
-- Mac版は公証を受けていないため、初回起動時に止められることがあります。その場合は右クリック（Control+クリック）から「開く」を選んでください。
+- Mac版はmacOS 26以降で使えます。公証を受けていないため、初めて開くときに止められることがあります。その場合は一度閉じて、「システム設定」→「プライバシーとセキュリティ」の下のほうにある「このまま開く」を押してください。
 - Linux版はAppImageです。ダウンロード後、実行権限を付けてから起動してください。
 - Windows 10は動作未確認です（公式の動作環境はWindows 11 x64）。
 
@@ -36,17 +36,17 @@ Releasesにある差分ファイル（.delta）や更新情報（appcast.xml / l
 
 This is the download page for Croodenater Video, a video editor for Mac, Windows, and Linux.
 
-### Download (latest version: 1.4.0)
+### Download (latest version: 1.4.1)
 
 Click the file for your OS to download it directly. No GitHub account is needed.
 
 | OS | File |
 | --- | --- |
-| Mac (Apple Silicon) | [CroodenaterVideo-1.4.0-b3.dmg](https://github.com/yotuqu/croodenater-video-updates/releases/download/mac-arm64/CroodenaterVideo-1.4.0-b3.dmg) |
-| Windows (x64) | [CroodenaterVideo-windows-x64-1.4.0-b3.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.0-b3.exe) |
-| Linux (x86_64) | [CroodenaterVideo-linux-x86_64-1.4.0-b3.AppImage](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.0-b3.AppImage) |
+| Mac (Apple Silicon) | [CroodenaterVideo-1.4.1-b4.dmg](https://github.com/yotuqu/croodenater-video-updates/releases/download/mac-arm64/CroodenaterVideo-1.4.1-b4.dmg) |
+| Windows (x64) | [CroodenaterVideo-windows-x64-1.4.1-b4.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.1-b4.exe) |
+| Linux (x86_64) | [CroodenaterVideo-linux-x86_64-1.4.1-b4.AppImage](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.1-b4.AppImage) |
 
-- The Mac version is not notarized, so macOS may block it the first time you open it. If that happens, right-click (or Control-click) the app and choose "Open".
+- The Mac version requires macOS 26 or later. It is not notarized, so macOS may block it the first time you open it. If that happens, close the message, then go to System Settings > Privacy & Security, scroll down, and click "Open Anyway".
 - The Linux version is an AppImage. After downloading, make it executable before running it.
 - Windows 10 has not been tested. The supported environment is Windows 11 (x64).
 
