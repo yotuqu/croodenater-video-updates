@@ -17,7 +17,22 @@ Mac・Windows・Linuxに対応しています。
 | Windows（x64） | [CroodenaterVideo-windows-x64-1.4.2-b5.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.2-b5.exe) |
 | Linux（x86_64） | [CroodenaterVideo-linux-x86_64-1.4.2-b5.tar.gz](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.2-b5.tar.gz) |
 
-- Mac版はmacOS 26以降で使えます。公証を受けていないため、初めて開くときに止められることがあります。その場合は一度閉じて、「システム設定」→「プライバシーとセキュリティ」の下のほうにある「このまま開く」を押してください。
+- **Mac版はmacOS 26以降に対応しています。** DMGを開き、Croodenater Videoを「アプリケーション」フォルダへ移動してください。公証を受けていないため、初回起動時にmacOSに止められることがあります。その場合は、次のどちらかの方法で開けます。
+
+  **ターミナルで開く方法**
+
+  ターミナルを開き、次のコマンドを貼り付けてReturnキーを押してください。その後、「アプリケーション」フォルダからCroodenater Videoを開いてください。
+
+  ```sh
+  xattr -dr com.apple.quarantine "/Applications/Croodenater Video.app"
+  ```
+
+  **システム設定から開く方法**
+
+  一度アプリを開こうとして警告を閉じ、「システム設定」→「プライバシーとセキュリティ」の下の方にある「このまま開く」を押し、確認画面で「開く」を選びます。
+
+  上記の操作は、このGitHubリポジトリまたは公式BOOTHページから入手した、信頼できるファイルに対してのみ行ってください。Mac全体のセキュリティ設定を無効にする必要はありません。
+
 - Linux版は、ダウンロードしたファイルを展開し、出てきた「.AppImage」をダブルクリックすると起動します。
 - Windows 10は動作未確認です（公式の動作環境はWindows 11 x64）。
 
@@ -46,7 +61,22 @@ Click the file for your OS to download it directly. No GitHub account is needed.
 | Windows (x64) | [CroodenaterVideo-windows-x64-1.4.2-b5.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.2-b5.exe) |
 | Linux (x86_64) | [CroodenaterVideo-linux-x86_64-1.4.2-b5.tar.gz](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.2-b5.tar.gz) |
 
-- The Mac version requires macOS 26 or later. It is not notarized, so macOS may block it the first time you open it. If that happens, close the message, then go to System Settings > Privacy & Security, scroll down, and click "Open Anyway".
+- **The Mac version requires macOS 26 or later.** Open the DMG and drag Croodenater Video into your Applications folder. Because the app is not notarized, macOS may block it on first launch. If that happens, you can use either of the following methods.
+
+  **Using Terminal**
+
+  Open Terminal, paste the command below, and press Return. Then open Croodenater Video from your Applications folder.
+
+  ```sh
+  xattr -dr com.apple.quarantine "/Applications/Croodenater Video.app"
+  ```
+
+  **Using System Settings**
+
+  Try opening the app, dismiss the warning, then go to System Settings > Privacy & Security, scroll down, and click "Open Anyway". Confirm by choosing "Open".
+
+  Only use these methods for trusted files obtained from this GitHub repository or the official BOOTH page. You do not need to disable your Mac's system-wide security settings.
+
 - For Linux, extract the downloaded file, then double-click the .AppImage file inside to start the app.
 - Windows 10 has not been tested. The supported environment is Windows 11 (x64).
 
