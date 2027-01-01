@@ -36,6 +36,10 @@ Mac・Windows・Linuxに対応しています。
 - Linux版は、ダウンロードしたファイルを展開し、出てきた「.AppImage」をダブルクリックすると起動します。
 - Windows 10は動作未確認です（公式の動作環境はWindows 11 x64）。
 
+### プラグインを作る人向け
+
+[CroodenaterVideo-PluginSDK2.zip](https://github.com/yotuqu/croodenater-video-updates/releases/download/plugin-sdk2/CroodenaterVideo-PluginSDK2.zip)（公開API 版2、1.4.3以降）。本体のソースコードが無くても、C / C++ / Objective-C / Rust でプラグインを作れます。説明は中の README.md にあります。
+
 ### BOOTHでも配布しています
 
 説明や更新内容はBOOTHの商品ページにまとめています。支援版（¥300、中身は無料版と同じ）もあります。
@@ -79,6 +83,10 @@ Click the file for your OS to download it directly. No GitHub account is needed.
 
 - For Linux, extract the downloaded file, then double-click the .AppImage file inside to start the app.
 - Windows 10 has not been tested. The supported environment is Windows 11 (x64).
+
+### For plugin developers
+
+[CroodenaterVideo-PluginSDK2.zip](https://github.com/yotuqu/croodenater-video-updates/releases/download/plugin-sdk2/CroodenaterVideo-PluginSDK2.zip) (public API version 2, Croodenater Video 1.4.3 or later). Build plugins in C, C++, Objective-C or Rust without the app source code. The README.md inside is in Japanese.
 
 ### Also available on BOOTH
 
