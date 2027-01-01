@@ -39,7 +39,7 @@ Mac・Windows・Linuxに対応しています。
 ### 使い方・更新内容
 
 - [使い方ガイド](https://yotuqu.github.io/croodenater-video-manual/)
-- [1.4.3 の新機能](https://yotuqu.github.io/croodenater-video-manual/whats-new.html)
+- [最新版の新機能](https://yotuqu.github.io/croodenater-video-manual/whats-new.html)
 
 ### プラグインを作る人向け
 
@@ -92,7 +92,7 @@ Click the file for your OS to download it directly. No GitHub account is needed.
 ### Guide and release notes
 
 - [User guide](https://yotuqu.github.io/croodenater-video-manual/en/)
-- [What’s new in 1.4.3](https://yotuqu.github.io/croodenater-video-manual/en/whats-new.html)
+- [What’s new](https://yotuqu.github.io/croodenater-video-manual/en/whats-new.html)
 
 ### For plugin developers
 
