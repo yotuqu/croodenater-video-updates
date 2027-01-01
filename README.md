@@ -7,15 +7,15 @@
 動画編集ソフト「コーディネーター（Croodenater Video）」のダウンロード場所です。
 Mac・Windows・Linuxに対応しています。
 
-### ダウンロード（最新版 1.4.2）
+### ダウンロード（最新版 1.4.3）
 
 お使いのOSに合ったファイルをクリックすると、そのままダウンロードできます。GitHubのアカウントは要りません。
 
 | OS | ファイル |
 | --- | --- |
-| Mac（Apple Silicon） | [CroodenaterVideo-1.4.2-b5.dmg](https://github.com/yotuqu/croodenater-video-updates/releases/download/mac-arm64/CroodenaterVideo-1.4.2-b5.dmg) |
-| Windows（x64） | [CroodenaterVideo-windows-x64-1.4.2-b5.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.2-b5.exe) |
-| Linux（x86_64） | [CroodenaterVideo-linux-x86_64-1.4.2-b5.tar.gz](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.2-b5.tar.gz) |
+| Mac（Apple Silicon） | [CroodenaterVideo-1.4.3.dmg](https://github.com/yotuqu/croodenater-video-updates/releases/download/mac-arm64/CroodenaterVideo-1.4.3.dmg) |
+| Windows（x64） | [CroodenaterVideo-windows-x64-1.4.3.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.3.exe) |
+| Linux（x86_64） | [CroodenaterVideo-linux-x86_64-1.4.3.tar.gz](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.3.tar.gz) |
 
 - **Mac版はmacOS 26以降に対応しています。** DMGを開き、Croodenater Videoを「アプリケーション」フォルダへ移動してください。公証を受けていないため、初回起動時にmacOSに止められることがあります。その場合は、次のどちらかの方法で開けます。
 
@@ -51,15 +51,15 @@ Releasesにある差分ファイル（.delta）や更新情報（appcast.xml / l
 
 This is the download page for Croodenater Video, a video editor for Mac, Windows, and Linux.
 
-### Download (latest version: 1.4.2)
+### Download (latest version: 1.4.3)
 
 Click the file for your OS to download it directly. No GitHub account is needed.
 
 | OS | File |
 | --- | --- |
-| Mac (Apple Silicon) | [CroodenaterVideo-1.4.2-b5.dmg](https://github.com/yotuqu/croodenater-video-updates/releases/download/mac-arm64/CroodenaterVideo-1.4.2-b5.dmg) |
-| Windows (x64) | [CroodenaterVideo-windows-x64-1.4.2-b5.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.2-b5.exe) |
-| Linux (x86_64) | [CroodenaterVideo-linux-x86_64-1.4.2-b5.tar.gz](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.2-b5.tar.gz) |
+| Mac (Apple Silicon) | [CroodenaterVideo-1.4.3.dmg](https://github.com/yotuqu/croodenater-video-updates/releases/download/mac-arm64/CroodenaterVideo-1.4.3.dmg) |
+| Windows (x64) | [CroodenaterVideo-windows-x64-1.4.3.exe](https://github.com/yotuqu/croodenater-video-updates/releases/download/windows-x64/CroodenaterVideo-windows-x64-1.4.3.exe) |
+| Linux (x86_64) | [CroodenaterVideo-linux-x86_64-1.4.3.tar.gz](https://github.com/yotuqu/croodenater-video-updates/releases/download/linux-x64/CroodenaterVideo-linux-x86_64-1.4.3.tar.gz) |
 
 - **The Mac version requires macOS 26 or later.** Open the DMG and drag Croodenater Video into your Applications folder. Because the app is not notarized, macOS may block it on first launch. If that happens, you can use either of the following methods.
 
