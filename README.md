@@ -38,7 +38,7 @@ Mac・Windows・Linuxに対応しています。
 
 ### プラグインを作る人向け
 
-[CroodenaterVideo-PluginSDK2.zip](https://github.com/yotuqu/croodenater-video-updates/releases/download/plugin-sdk2/CroodenaterVideo-PluginSDK2.zip)（公開API 版2、1.4.3以降）。本体のソースコードが無くても、C / C++ / Objective-C / Rust でプラグインを作れます。説明は中の README.md にあります。
+[CroodenaterVideo-PluginSDK-2.1.1.zip](https://github.com/yotuqu/croodenater-video-updates/releases/download/plugin-sdk-2.1.1/CroodenaterVideo-PluginSDK-2.1.1.zip)（プラグイン開発キット 2.1.1、Croodenater Video 1.4.3以降）。本体のソースコードが無くても、C / C++ / Objective-C / Rust でプラグインを作れます。説明は中の README.md にあります。
 
 ### BOOTHでも配布しています
 
@@ -86,7 +86,7 @@ Click the file for your OS to download it directly. No GitHub account is needed.
 
 ### For plugin developers
 
-[CroodenaterVideo-PluginSDK2.zip](https://github.com/yotuqu/croodenater-video-updates/releases/download/plugin-sdk2/CroodenaterVideo-PluginSDK2.zip) (public API version 2, Croodenater Video 1.4.3 or later). Build plugins in C, C++, Objective-C or Rust without the app source code. The README.md inside is in Japanese.
+[CroodenaterVideo-PluginSDK-2.1.1.zip](https://github.com/yotuqu/croodenater-video-updates/releases/download/plugin-sdk-2.1.1/CroodenaterVideo-PluginSDK-2.1.1.zip) (Plugin SDK 2.1.1, for Croodenater Video 1.4.3 or later). Build plugins in C, C++, Objective-C or Rust without the app source code. The README.md inside is in Japanese.
 
 ### Also available on BOOTH
 
